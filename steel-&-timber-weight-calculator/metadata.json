@@ -1,0 +1,5 @@
+{
+  "name": "Steel & Timber Weight Calculator",
+  "description": "An application to calculate the combined weight of a steel beam (SHS, RHS, PFC) with attached timber pieces. Users can select standard steel sizes, input lengths, and define multiple timber components to get a detailed part list and total weight.",
+  "requestFramePermissions": []
+}
